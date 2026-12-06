@@ -1,7 +1,6 @@
-title: MATLAB example
-description: >
-  This project shows how to incorporate MATLAB into a reproducible
-  research project.
+title: asp
+description: >-
+  hb,nm./
 # environments:
 #   matlab:
 #     kind: matlab
@@ -45,3 +44,11 @@ figures:
 
 showcase:
   - figure: figures/plot.png
+owner: aspvoice100-prog
+name: asp
+hub: https://calkit.io
+git_repo_url: https://github.com/aspvoice100-prog/asp
+derived_from:
+  project: calkit/example-matlab
+  git_repo_url: https://github.com/calkit/example-matlab
+  git_rev: a01911ba465c9cc5d250021c577662fd4cd54984
